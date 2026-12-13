@@ -9,6 +9,8 @@ Version **0.11.1-alpha**. Langue de base : **anglais**. Le français est inclus.
 > GTA VI et GTA sont des marques de Take-Two Interactive. Ce projet n'est pas
 > affilié à Rockstar Games, à Take-Two ni à LarpCity.
 
+**Guide pas à pas : [TUTORIEL.md](TUTORIEL.md)**
+
 ## Télécharger
 
 Le paquet est dans la release **v0.11.1-alpha** :
@@ -172,6 +174,7 @@ Le ZIP de release contient :
 | `mods\ViceHook.dll` | Hôte de plugins |
 | `mods\ethan0l.asi` | Le menu |
 | `mods\éthan0l\` | Réglages, langues, thèmes, logo, listes |
+| `TUTORIEL.md` | Guide pas à pas d'installation et d'utilisation |
 | `LICENSE` | Licence MIT du menu d'origine |
 | `NOTICE` | Modifications et attributions |
 | `licenses\` | Licences et attributions des composants |
