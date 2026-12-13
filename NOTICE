@@ -1,0 +1,15 @@
+# NOTICE
+
+`mods/ethan0l.asi` est une version modifiée du menu open source sous licence
+MIT dont le copyright et le texte complet sont dans `LICENSE` (projet d'origine :
+https://github.com/ACDevkit/Kerosene).
+
+Modifications apportées :
+
+- nom et interface éthan0l ;
+- langue par défaut : anglais ;
+- thème, logo et textes éthan0l ;
+- mises à jour automatiques désactivées.
+
+ViceHook, SDL3 et les autres composants ont leurs licences et attributions dans
+le dossier `licenses/` du ZIP de release.
