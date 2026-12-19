@@ -83,7 +83,7 @@ Commandes de base :
 | Valider | Entrée | X |
 | Revenir | Retour arrière | O |
 
-Si F4 ne fait rien, va au point 12.
+Si F4 ne fait rien, va au point 14.
 
 ## 5. Comment ça marche
 
@@ -134,8 +134,10 @@ disponible). C'est normal pour une alpha.
 
 1. Prends une arme en main (ou `Weapons > Give Weapons`).
 2. Ouvre `Customize Weapons`.
-3. Choisis une pièce (canon, crosse, chargeur, lunette, **silencieux**…).
-4. Choisis la **finition** : **or**, argent, noir, camouflage… puis la couleur
+3. Choisis une pièce parmi celles du jeu (canon, crosse, chargeur, lunette,
+   **silencieux**…).
+4. Choisis la **finition** parmi celles du jeu (**or**, argent, noir,
+camouflage… selon ce que le jeu propose), puis la couleur
    et la variante unique.
 5. Les statistiques de l'arme s'affichent et se mettent à jour.
 6. `Saved Weapons` enregistre l'arme personnalisée (200 emplacements).
@@ -161,8 +163,10 @@ Aucun magasin ni PNJ n'est nécessaire : tout se fait depuis le menu.
   **Insert** (Reload Plugins de ViceHook).
 - `Reload Menu` enregistre `settings.ini` tout de suite, puis recharge éthan0l :
   la nouvelle langue ou le nouveau thème s'applique immédiatement.
-- Si le menu ne répond plus : `Settings > Reload Menu`. S'il ne s'ouvre plus :
-  appuie sur **Insert**, ou relance le jeu. La langue est déjà enregistrée dans
+- Si le menu répond encore mais n'applique pas la langue ou le thème :
+  `Settings > Reload Menu`. S'il est bloqué, planté ou ne s'ouvre plus :
+  appuie sur **Insert** (Reload Plugins de ViceHook, il fonctionne menu fermé),
+  ou relance le jeu. La langue est déjà enregistrée dans
   `mods\éthan0l\settings.ini`.
 
 Langues incluses : anglais, français, allemand, espagnol (Mexique), portugais
@@ -263,8 +267,9 @@ mise à jour du menu : elle peut remplacer le thème et les textes éthan0l.
    `menu_key=Home`, puis relance le jeu.
 8. Après une mise à jour de LarpCity, remets `bin\xinput1_4.dll` : le fichier
    peut disparaître.
-9. Menu figé ou langue qui ne change pas : `F4 > Settings > Reload Menu`, ou
-   **Insert**.
+9. Langue ou thème qui ne s'applique pas, menu qui répond encore :
+   `F4 > Settings > Reload Menu`. Menu bloqué, planté ou fermé : **Insert**
+   (Reload Plugins), ou relance le jeu.
 
 ## 15. Désinstaller
 

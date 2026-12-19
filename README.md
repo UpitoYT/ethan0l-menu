@@ -35,8 +35,9 @@ Le dépôt contient la documentation, le logo et la licence MIT. Le ZIP contient
   (titres, descriptions, notifications, journal), dans les 9 langues.
 - **Atelier d'armes : `F4 > Weapons > Customize Weapons`**. Comme pour les
   véhicules, tu modifies l'arme tenue sans aller chez Ammu-Nation : toutes les
-  pièces (canon, crosse, chargeur, lunette, silencieux…), les finitions
-  (dont **l'or**, l'argent, le noir…), les couleurs et les camouflages, avec les
+  pièces proposées par le jeu (canon, crosse, chargeur, lunette, silencieux…),
+  les finitions du jeu (or, argent, noir… selon ce que le jeu propose), les
+  couleurs et les camouflages, avec les
   statistiques, les configurations enregistrées et les variantes uniques du jeu.
   `Saved Weapons` garde jusqu'à 200 armes personnalisées, `Loadouts` 200
   équipements complets.
@@ -86,7 +87,8 @@ ViceHook charge `mods\ethan0l.asi`, le menu s'ouvre en jeu et lit/écrit
 Pour **0.14.0-alpha** (19 décembre 2026) : le binaire compile sans erreur, les
 9 fichiers de langue passent le validateur du projet, et le paquet a été
 assemblé. **Rien n'a encore été testé en jeu** : les avions 020 / 015A et le
-P-996 LAZER dans Planes, `Customize Weapons` (silencieux en or, finitions), le
+P-996 LAZER dans Planes, `Customize Weapons` (pièces et finitions, dont un
+silencieux en or), le
 bouton `Reload Menu`, le nouveau logo dans la bannière et les traductions.
 Sauvegarde ta partie et vérifie ces points en premier.
 
@@ -159,9 +161,10 @@ Le menu démarre en **anglais**.
 
 1. Prends une arme en main (ou donne-la avec `Weapons > Give Weapons`).
 2. `F4 > Weapons > Customize Weapons`.
-3. Choisis une pièce : canon, crosse, chargeur, lunette, **silencieux**, etc.
-4. Choisis la **finition** (or, argent, noir, camouflage…), la couleur, le
-   camouflage, la variante unique.
+3. Choisis une pièce proposée par le jeu : canon, crosse, chargeur, lunette,
+   **silencieux**, etc.
+4. Choisis la **finition** parmi celles du jeu (or, argent, noir, camouflage…),
+   la couleur, le camouflage, la variante unique.
 5. Les statistiques se mettent à jour à l'écran. `Saved Weapons` garde l'arme
    personnalisée (200 emplacements), `Loadouts` garde l'équipement complet.
 
@@ -185,8 +188,12 @@ Les hélicoptères et avions sont posés 1,5 m plus haut et retombent doucement.
 - Appuie ensuite sur **`Settings > Reload Menu`** (juste sous Language) ou sur
   **Insert**. Le menu enregistre `settings.ini` et se recharge tout de suite :
   la nouvelle langue ou le nouveau thème s'applique sans relancer le jeu.
-- Si le menu ne répond plus, ouvre-le et fais `Settings > Reload Menu`. Si le
-  menu ne s'ouvre plus du tout, appuie sur **Insert** ou relance le jeu.
+- Si le menu répond encore mais n'applique pas la nouvelle langue ou le thème,
+  fais `Settings > Reload Menu`. S'il est bloqué, planté ou ne s'ouvre plus,
+  `Reload Menu` n'est pas accessible : appuie sur **Insert** (Reload Plugins de
+  ViceHook, il marche menu fermé) ou relance le jeu. Tu peux aussi lier la ligne
+  `Reload Menu` à une touche avec `Settings > Key Bindings` pour l'utiliser
+  menu fermé (à vérifier en jeu).
 - Si tu as changé la touche de rechargement dans la configuration de ViceHook,
   utilise cette touche-là.
 
