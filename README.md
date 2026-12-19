@@ -9,6 +9,8 @@ Version **0.11.1-alpha**. Langue de base : **anglais**. Le français est inclus.
 > GTA VI et GTA sont des marques de Take-Two Interactive. Ce projet n'est pas
 > affilié à Rockstar Games, à Take-Two ni à LarpCity.
 
+**Site : https://ethan0l-menu-gta-vi-1ar88t.freebuff.site**
+
 **Guide pas à pas : [TUTORIEL.md](TUTORIEL.md)**
 
 ## Télécharger
@@ -25,7 +27,7 @@ Le dépôt contient la documentation et la licence MIT. Le ZIP contient `bin`,
 | --- | --- |
 | Jeu | GTA VI, mode histoire, build 1.0.2.1 |
 | LarpCity | v1.3.1 — Windows AMD (FULL), commit `87f9017` |
-| Lanceur du jeu | `series-x.cmd` (profil Xbox Series X) |
+| Lanceur du jeu | `series-x.cmd` (profil Xbox Series X) et `series-s.cmd` (profil Xbox Series S) |
 | Chargeur du menu | ViceHook : `bin\xinput1_4.dll` + `mods\ViceHook.dll` |
 | Windows | Windows 11 Famille 64 bits, build 26300 |
 | Processeur | AMD Ryzen 5 9600X (6 cœurs, 12 threads) |
@@ -34,7 +36,8 @@ Le dépôt contient la documentation et la licence MIT. Le ZIP contient `bin`,
 | Affichage | 1920 × 1080, 60 images/s |
 | Menu | éthan0l 0.11.1-alpha |
 
-`series-s.cmd` (profil Xbox Series S) et les cartes NVIDIA n'ont pas été testés.
+Le lanceur `series-s.cmd` (profil Xbox Series S) fonctionne avec le menu de mods.
+Les cartes NVIDIA n'ont pas été testées.
 
 ### Ce qui a été vérifié
 
@@ -59,7 +62,8 @@ langue à l'écran et `Set Cash` / `Add Cash`. Cette version est une alpha.
 
 Le jeu se lance avec **`series-x.cmd`**. Ce fichier appelle `bin\launch.ps1`, qui
 démarre `bin\larp.exe` avec le profil **Xbox Series X**. Pour une carte avec
-6 à 12 Go de VRAM, `series-s.cmd` utilise le profil Series S (non testé ici).
+6 à 12 Go de VRAM, `series-s.cmd` utilise le profil Series S. Le lanceur
+Series S fonctionne avec le menu de mods.
 
 Le menu n'a pas de lanceur séparé :
 
@@ -236,7 +240,8 @@ ViceHook, SDL3 et les autres composants ont leurs propres licences dans
 - Le menu ne saute pas les chapitres.
 - Le portefeuille est plafonné à 20 000 $.
 - Un seul menu à la fois.
-- `series-s.cmd` et les cartes NVIDIA ne sont pas testés.
+- Les cartes NVIDIA ne sont pas testées. Le lanceur `series-s.cmd` (Series S)
+  fonctionne avec le menu de mods.
 - L'ancien nom reste dans les fichiers de licence (attribution obligatoire)
   et dans neuf chaînes internes du binaire : le mutex local, les noms de
   hooks, la version et les adresses de mise à jour. Ces chaînes ne s'affichent
