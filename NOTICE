@@ -2,14 +2,18 @@
 
 `mods/ethan0l.asi` est une version modifiée du menu open source sous licence
 MIT dont le copyright et le texte complet sont dans `LICENSE` (projet d'origine :
-https://github.com/ACDevkit/Kerosene).
+https://github.com/ACDevkit/Kerosene, version 0.14.0-alpha).
 
 Modifications apportées :
 
-- nom et interface éthan0l ;
+- nom et interface éthan0l (textes, journal, notifications, 9 langues) ;
 - langue par défaut : anglais ;
-- thème, logo et textes éthan0l ;
-- mises à jour automatiques désactivées.
+- logo éthan0l violet et blanc (bannière, thème, icône), thème éthan0l Bleu Premium ;
+- atelier d'armes : Customize Weapons, Saved Weapons et Loadouts de la 0.14.0 ;
+- avions : spawn des avions 020 et 015A corrigé, P-996 LAZER ajouté dans Planes ;
+- bouton Reload Menu dans Settings (recharge le menu et applique langue ou thème) ;
+- mises à jour automatiques désactivées (`update_check=0`) ;
+- `data/vehicles.txt` : ligne `Planes|lazer`.
 
-ViceHook, SDL3 et les autres composants ont leurs licences et attributions dans
-le dossier `licenses/` du ZIP de release.
+ViceHook 0.20.0, SDL3 et les autres composants ont leurs licences et attributions
+dans le dossier `licenses/` du ZIP de release.

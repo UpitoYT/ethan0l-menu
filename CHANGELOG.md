@@ -1,5 +1,21 @@
 # Journal des versions
 
+## 0.14.0-alpha — 19 décembre 2026
+
+Nouvelle base : **Kerosene 0.14.0-alpha** (licence MIT), renommée éthan0l.
+
+- **Renommage complet** : tous les textes visibles du menu disent éthan0l (titres, descriptions, notifications, journal `[éthan0l]`). Les 9 fichiers de langue sont re-calés sur les nouveaux textes ; les 9 langues incluent le polonais.
+- **Atelier d'armes** : `Weapons > Customize Weapons` (toutes les pièces, finitions dont l'or, couleurs, camouflages, statistiques, configurations, variantes uniques), `Saved Weapons` (200) et `Loadouts` (200) — sans passer par Ammu-Nation.
+- **Avions** :
+  - les avions **020** et **015A** ne s'enfoncent plus dans le sol : limites de taille des modèles élargies (100 m × 100 m × 40 m), tous les avions et hélicoptères apparaissent 1,5 m plus haut, seuil de secours anti-enfoncement relevé (1,2 m sous le sol au lieu de 3 m) ;
+  - le **P-996 LAZER** (avion de chasse) est ajouté dans `Spawner > Vehicle Spawner > Planes` en plus de `Emergency & Military`.
+- **Bouton `Reload Menu`** dans `Settings`, juste sous `Language` : enregistre `settings.ini` immédiatement puis recharge le menu (langue, thème, menu bloqué). Même effet que `Insert` (Reload Plugins de ViceHook). Traduit dans les 9 langues ; les textes d'aide de `Language` renvoient vers ce bouton.
+- **Logo éthan0l** violet et blanc : bannière du menu, thème bleu, icône du site, logo du dépôt GitHub.
+- **ViceHook 0.20.0** et le chargeur `xinput1_4.dll` correspondants sont fournis dans le ZIP ; `sdl3\SDL3.dll` (manettes PlayStation / Switch) est joint en option.
+- Thème **éthan0l Bleu Premium** (`themes\ethan0l_blue.ini`) mis à jour pour la 0.14.0, avec le nouveau logo.
+- `update_check=0` par défaut et dans le `settings.ini` livré : les mises à jour automatiques restent coupées.
+- À vérifier en jeu : avions 020 / 015A / LAZER, atelier d'armes, bouton `Reload Menu`, logo et traductions. Le binaire compile, les langues passent le validateur, mais la version n'a pas été lancée en jeu.
+
 ## 0.11.1-alpha — 13 décembre 2026
 
 Première version publiée sous le nom **éthan0l**.
