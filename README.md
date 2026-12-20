@@ -1,10 +1,10 @@
 # éthan0l — menu de mods pour GTA VI (Vodka)
 
 Menu de mods pour le **mode histoire** de GTA VI, sur **Vodka** (émulation Xbox Series).
-Version **0.15.0-alpha**, sur la base d'un menu open source sous licence MIT.
+Version **0.15.1-alpha**, sur la base d'un menu open source sous licence MIT.
 
-> La **0.15.0-alpha** est la version la plus complète et la plus stable : elle reprend la 0.12.5-alpha
-> (onglet Music) sous le numéro le plus récent, au-dessus de la 0.14.0-alpha (autre ligne, sans l'onglet Music).
+> La **0.15.1-alpha** est la version la plus complète et la plus stable : elle reprend la 0.15.0-alpha
+> (onglet Music) avec l'onglet Workshop retiré.
 Langue de base : **anglais**. Le français est inclus.
 
 > Projet de fan, non officiel. Mode histoire uniquement, jamais en ligne.
@@ -14,6 +14,16 @@ Langue de base : **anglais**. Le français est inclus.
 > affilié à Rockstar Games, à Take-Two, à Vodka ni aux auteurs du menu d'origine.
 
 **Guide pas à pas : [TUTORIEL.md](TUTORIEL.md)**
+
+## Nouveautés de la 0.15.1-alpha
+
+### Onglet Workshop retiré
+
+- L'onglet **Workshop** n'est plus dans le menu principal (`F4`).
+- La ligne **Workshop** est aussi retirée de `Settings`.
+- Le Workshop reste toujours coupé : le menu ne contacte plus kerosene.gg et n'installe ni thème ni
+  module depuis ce service.
+- Rien d'autre ne change : l'onglet Music, le HUD, les voitures Standout et les armes sont les mêmes.
 
 ## Nouveautés de la 0.15.0-alpha (reprise de la 0.12.5-alpha)
 
@@ -189,7 +199,7 @@ Langue de base : **anglais**. Le français est inclus.
 
 ## Contenu du paquet
 
-Le ZIP de release contient un dossier `ethan0l-menu-v0.15.0-alpha` :
+Le ZIP de release contient un dossier `ethan0l-menu-v0.15.1-alpha` :
 
 | Chemin | Rôle |
 | --- | --- |

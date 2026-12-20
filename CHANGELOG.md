@@ -1,3 +1,12 @@
+## 0.15.1-alpha — 20 décembre 2026
+
+Menu : l'onglet **Workshop** est retiré.
+
+- L'onglet `Workshop` (`F4 > Workshop`) est retiré du menu principal.
+- La ligne `Workshop` est aussi retirée de `Settings`.
+- Le Workshop reste toujours coupé : le menu ne contacte plus kerosene.gg (`workshop_*` dans `settings.ini` est ignoré, `workshop_enabled` reste à 0).
+- Rien d'autre ne change : l'onglet Music, le HUD, les voitures Standout et les armes sont les mêmes.
+
 ## 0.15.0-alpha — 19 décembre 2026
 
 **Nouveau numéro de version.** La version la plus complète et la plus stable (onglet Music, HUD réglable, correctifs de la ligne 0.12.x) passe de 0.12.5-alpha à **0.15.0-alpha**. Elle porte maintenant le numéro le plus récent du dépôt, au-dessus de la 0.14.0-alpha (autre ligne : logo violet, Reload Menu, sans l'onglet Music). Aucun autre changement de code : le contenu est celui de la 0.12.5-alpha ci-dessous ; les étiquettes NEW de l'onglet Music s'appellent maintenant 0.15.0.

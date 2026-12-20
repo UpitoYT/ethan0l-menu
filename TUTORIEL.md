@@ -1,7 +1,7 @@
 # TUTORIEL — installer et utiliser éthan0l
 
 Ce guide explique l'installation et l'utilisation du menu **éthan0l** pour
-GTA VI sur **Vodka**. Version **0.15.0-alpha** (base open source, licence MIT).
+GTA VI sur **Vodka**. Version **0.15.1-alpha** (base open source, licence MIT).
 
 Le résumé des fonctions est dans le [README](README.md). Ce tutoriel donne les
 étapes dans l'ordre.
@@ -17,8 +17,8 @@ Le résumé des fonctions est dans le [README](README.md). Ce tutoriel donne les
 
 ## 2. Télécharger
 
-Prends le fichier **`ethan0l-menu-v0.15.0-alpha.zip`** et son fichier `.sha256`.
-Décompresse le ZIP. Ouvre le dossier `ethan0l-menu-v0.15.0-alpha`.
+Prends le fichier **`ethan0l-menu-v0.15.1-alpha.zip`** et son fichier `.sha256`.
+Décompresse le ZIP. Ouvre le dossier `ethan0l-menu-v0.15.1-alpha`.
 
 Le fichier `ethan0l.asi` seul ne suffit pas : il faut aussi le dossier
 `mods\éthan0l` (langues, thèmes, logo, listes) et le nouveau `ViceHook.dll`.
@@ -86,7 +86,6 @@ de GTA VI.
 | `Creator & Freecam` | Caméra libre et création |
 | `Spooner` | Placer et déplacer des objets |
 | `Sandbox` | Outils bac à sable |
-| `Workshop` | Thèmes et modules de la communauté |
 | `Settings` | Langue, thème, touches, mises à jour |
 
 Certaines lignes sont marquées **EXP** (expérimental) ou **N/A** (non
