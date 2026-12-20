@@ -13,6 +13,7 @@ Le résumé des fonctions est dans le [README](README.md). Ce tutoriel donne les
 - Windows 64 bits.
 - Une copie de ta sauvegarde avant de commencer.
 - Un seul menu installé. Retire les autres menus avant de commencer.
+- Sur Vodka, **tous les paramètres graphiques fonctionnent avec le menu**, avec les profils **PS5 Pro**, **Xbox Series X** et **Xbox Series S**.
 
 ## 2. Télécharger
 

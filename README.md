@@ -226,6 +226,16 @@ Le dossier du jeu est celui qui contient `vodka.exe` (ici `vodka-win64(3)`).
 2. Charge ta partie.
 3. Appuie sur **F4** (manette : **RB + gauche**).
 
+## Paramètres graphiques (Vodka)
+
+Sur **Vodka**, **tous les paramètres graphiques fonctionnent avec le menu éthan0l**, avec les trois profils graphiques :
+
+- **PS5 Pro** (Vodka 0.8.0 et plus récent) ;
+- **Xbox Series X** ;
+- **Xbox Series S**.
+
+Change de profil de console ou de réglages graphiques dans Vodka comme tu veux : le menu continue de fonctionner.
+
 ## Commandes
 
 | Touche | Action |
